@@ -1,5 +1,13 @@
 Coming soon!
 
+Getting Started
+---------------
+1. Install the package
+2. Assign yourself the permission set **Convert File Tags to Topics**.
+3. Go to the tab **Convert File Tags to Topics**.
+  * Select which files whose tags to convert
+  * Click Submit button, this launches a background batch apex job
+
 Error Notifications
 -------------------
 
